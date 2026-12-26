@@ -1,1 +1,167 @@
-PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjQ3NiIgdmlld0JveD0iMCAwIDEyMDAgNDc2IiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUgZGVzYyI+CiAgPHRpdGxlIGlkPSJ0aXRsZSI+UmFodWwncyBDb2RleCBlbmdpbmVlcmluZyBhY3Rpdml0eSBvdmVyIHRoZSByb2xsaW5nIGxhc3QgdHdvIHdlZWtzPC90aXRsZT4KICA8ZGVzYyBpZD0iZGVzYyI+Um9sbGluZyAxNC1kYXkgQ29kZXggYWN0aXZpdHkgYWNyb3NzIGFsbCB3b3Jrc3BhY2VzIGZyb20gMTIgRGVjIHRvIDI1IERlYyAyMDI2OiAzNTQuNzBNIHRvdGFsIHRva2VucywgOTYuOSBwZXJjZW50IGlucHV0IHJldXNlLCAxMC45OU0gZnJlc2ggaW5wdXQgdG9rZW5zLCA3NjguNEsgb3V0cHV0IHRva2VucywgMTAwIHNlc3Npb25zLCAyLDk3OSBtb2RlbCBjYWxscywgYW5kIDE0IGFjdGl2ZSBkYXlzLiBUaGUgY3VycmVudCBwYXJ0aWFsIGRheSBpcyBpbmNsdWRlZC4gVGhpcyBncmFwaGljIHJlZnJlc2hlcyBhdXRvbWF0aWNhbGx5IGV2ZXJ5IDEyIGhvdXJzOyBsYXN0IHN5bmMgMjUgRGVjIDIwMjYgMTc6MDYgSVNULjwvZGVzYz4KCiAgPGRlZnM+CiAgICA8cGF0dGVybiBpZD0iZ3JpZCIgd2lkdGg9IjI4IiBoZWlnaHQ9IjI4IiBwYXR0ZXJuVW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgPGNpcmNsZSBjeD0iMS41IiBjeT0iMS41IiByPSIxLjI1IiBmaWxsPSIjMzAzNjNkIiBvcGFjaXR5PSIwLjQ2Ii8+CiAgICA8L3BhdHRlcm4+CiAgICA8ZmlsdGVyIGlkPSJsaXZlLXN0YXR1cy1nbG93IiB4PSItMTgwJSIgeT0iLTE4MCUiIHdpZHRoPSI0NjAlIiBoZWlnaHQ9IjQ2MCUiPgogICAgICA8ZmVHYXVzc2lhbkJsdXIgaW49IlNvdXJjZUdyYXBoaWMiIHN0ZERldmlhdGlvbj0iNC41IiByZXN1bHQ9ImJsdXIiLz4KICAgICAgPGZlRmxvb2QgZmxvb2QtY29sb3I9IiMzOWQzNTMiIGZsb29kLW9wYWNpdHk9IjAuOSIgcmVzdWx0PSJnbG93LWNvbG9yIi8+CiAgICAgIDxmZUNvbXBvc2l0ZSBpbj0iZ2xvdy1jb2xvciIgaW4yPSJibHVyIiBvcGVyYXRvcj0iaW4iIHJlc3VsdD0iY29sb3JlZC1nbG93Ii8+CiAgICAgIDxmZU1lcmdlPgogICAgICAgIDxmZU1lcmdlTm9kZSBpbj0iY29sb3JlZC1nbG93Ii8+CiAgICAgICAgPGZlTWVyZ2VOb2RlIGluPSJTb3VyY2VHcmFwaGljIi8+CiAgICAgIDwvZmVNZXJnZT4KICAgIDwvZmlsdGVyPgogIDwvZGVmcz4KCiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjExOTgiIGhlaWdodD0iNDc0IiByeD0iMjQiIGZpbGw9IiMwZDExMTciIHN0cm9rZT0iIzMwMzYzZCIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjExOTYiIGhlaWdodD0iNDcyIiByeD0iMjMiIGZpbGw9InVybCgjZ3JpZCkiIG9wYWNpdHk9IjAuNDIiLz4KCiAgPGcgZm9udC1mYW1pbHk9InVpLW1vbm9zcGFjZSwgU0ZNb25vLVJlZ3VsYXIsICdDYXNjYWRpYSBDb2RlJywgJ1JvYm90byBNb25vJywgTWVubG8sIE1vbmFjbywgQ29uc29sYXMsICdMaWJlcmF0aW9uIE1vbm8nLCBtb25vc3BhY2UiIGZvbnQtdmFyaWFudC1udW1lcmljPSJ0YWJ1bGFyLW51bXMiPgogICAgPHRleHQgeD0iNTIiIHk9IjUwIiBmaWxsPSIjOGI5NDllIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNjAwIiBsZXR0ZXItc3BhY2luZz0iMS43Ij5DT0RFWCAvIEVOR0lORUVSSU5HIEFDVElWSVRZPC90ZXh0PgoKICAgIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDkwOCAyNykiPgogICAgICA8cmVjdCB3aWR0aD0iMjQwIiBoZWlnaHQ9IjM4IiByeD0iMTkiIGZpbGw9IiMxNjFiMjIiIHN0cm9rZT0iIzMwMzYzZCIvPgogICAgICA8Y2lyY2xlIGN4PSIyMyIgY3k9IjE5IiByPSIxNSIgZmlsbD0iIzM5ZDM1MyIgb3BhY2l0eT0iMC4wNyIvPgogICAgICA8Y2lyY2xlIGN4PSIyMyIgY3k9IjE5IiByPSI5IiBmaWxsPSIjMzlkMzUzIiBvcGFjaXR5PSIwLjE2IiBmaWx0ZXI9InVybCgjbGl2ZS1zdGF0dXMtZ2xvdykiLz4KICAgICAgPGNpcmNsZSBjeD0iMjMiIGN5PSIxOSIgcj0iNC41IiBmaWxsPSIjMzlkMzUzIiBmaWx0ZXI9InVybCgjbGl2ZS1zdGF0dXMtZ2xvdykiLz4KICAgICAgPHRleHQgeD0iNDMiIHk9IjI0IiBmaWxsPSIjYzlkMWQ5IiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNjAwIiBsZXR0ZXItc3BhY2luZz0iMC44NSI+QVVUTy1SRUZSRVNIIMK3IDEySDwvdGV4dD4KICAgIDwvZz4KCiAgICA8dGV4dCB4PSI1MiIgeT0iMTEyIiBmaWxsPSIjZjBmNmZjIiBmb250LXNpemU9IjUwIiBmb250LXdlaWdodD0iNzAwIiBsZXR0ZXItc3BhY2luZz0iLTEuNiI+MzU0LjcwTTwvdGV4dD4KICAgIDx0ZXh0IHg9IjI0OCIgeT0iMTA0IiBmaWxsPSIjOGI5NDllIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNjAwIiBsZXR0ZXItc3BhY2luZz0iMS4zNSI+VE9UQUwgVE9LRU5TPC90ZXh0PgogICAgPHRleHQgeD0iNTIiIHk9IjE0MCIgZmlsbD0iI2M5ZDFkOSIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjYwMCIgbGV0dGVyLXNwYWNpbmc9IjAuNyI+Uk9MTElORyAxNCBEQVlTIMK3IDEyIERFQyBUTyAyNSBERUMgMjAyNiDCtyBBU0lBL0tPTEtBVEE8L3RleHQ+CiAgICA8dGV4dCB4PSIxMTQ4IiB5PSIxMDAiIHRleHQtYW5jaG9yPSJlbmQiIGZpbGw9IiM4Yjk0OWUiIGZvbnQtc2l6ZT0iMTMiPlJvbGxpbmcgMTQtZGF5IHdpbmRvdzwvdGV4dD4KICAgIDx0ZXh0IHg9IjExNDgiIHk9IjEyNCIgdGV4dC1hbmNob3I9ImVuZCIgZmlsbD0iIzhiOTQ5ZSIgZm9udC1zaXplPSIxMyI+Q3VycmVudCBwYXJ0aWFsIGRheSBpbmNsdWRlZDwvdGV4dD4KICAgIDx0ZXh0IHg9IjExNDgiIHk9IjE0OCIgdGV4dC1hbmNob3I9ImVuZCIgZmlsbD0iI2M5ZDFkOSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjYwMCI+TEFTVCBTWU5DIMK3IDI1IERFQyAyMDI2IMK3IDE3OjA2IElTVDwvdGV4dD4KCiAgICA8cGF0aCBkPSJNNTIgMTY4IEgxMTQ4IiBzdHJva2U9IiMyMTI2MmQiLz4KCiAgICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1MiAxODcpIj4KICAgICAgPHRleHQgeT0iMjAiIGZpbGw9IiNmMGY2ZmMiIGZvbnQtc2l6ZT0iMjEiIGZvbnQtd2VpZ2h0PSI3MDAiPjk2LjklPC90ZXh0PgogICAgICA8dGV4dCB5PSI0MyIgZmlsbD0iIzhiOTQ5ZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjYwMCIgbGV0dGVyLXNwYWNpbmc9IjEiPklOUFVUIFJFVVNFPC90ZXh0PgogICAgPC9nPgogICAgPHBhdGggZD0iTTI0NCAxODQgVjIzMiIgc3Ryb2tlPSIjMzAzNjNkIi8+CiAgICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNzggMTg3KSI+CiAgICAgIDx0ZXh0IHk9IjIwIiBmaWxsPSIjZjBmNmZjIiBmb250LXNpemU9IjIxIiBmb250LXdlaWdodD0iNzAwIj4xMC45OU08L3RleHQ+CiAgICAgIDx0ZXh0IHk9IjQzIiBmaWxsPSIjOGI5NDllIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNjAwIiBsZXR0ZXItc3BhY2luZz0iMSI+RlJFU0ggSU5QVVQ8L3RleHQ+CiAgICA8L2c+CiAgICA8cGF0aCBkPSJNNDcwIDE4NCBWMjMyIiBzdHJva2U9IiMzMDM2M2QiLz4KICAgIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUwNCAxODcpIj4KICAgICAgPHRleHQgeT0iMjAiIGZpbGw9IiNmMGY2ZmMiIGZvbnQtc2l6ZT0iMjEiIGZvbnQtd2VpZ2h0PSI3MDAiPjc2OC40SzwvdGV4dD4KICAgICAgPHRleHQgeT0iNDMiIGZpbGw9IiM4Yjk0OWUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI2MDAiIGxldHRlci1zcGFjaW5nPSIxIj5PVVRQVVQ8L3RleHQ+CiAgICA8L2c+CiAgICA8cGF0aCBkPSJNNjg2IDE4NCBWMjMyIiBzdHJva2U9IiMzMDM2M2QiLz4KICAgIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDcyMCAxODcpIj4KICAgICAgPHRleHQgeT0iMjAiIGZpbGw9IiNmMGY2ZmMiIGZvbnQtc2l6ZT0iMjEiIGZvbnQtd2VpZ2h0PSI3MDAiPjEwMDwvdGV4dD4KICAgICAgPHRleHQgeT0iNDMiIGZpbGw9IiM4Yjk0OWUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI2MDAiIGxldHRlci1zcGFjaW5nPSIxIj5TRVNTSU9OUzwvdGV4dD4KICAgIDwvZz4KICAgIDxwYXRoIGQ9Ik04NjYgMTg0IFYyMzIiIHN0cm9rZT0iIzMwMzYzZCIvPgogICAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoOTAwIDE4NykiPgogICAgICA8dGV4dCB5PSIyMCIgZmlsbD0iI2YwZjZmYyIgZm9udC1zaXplPSIyMSIgZm9udC13ZWlnaHQ9IjcwMCI+Miw5Nzk8L3RleHQ+CiAgICAgIDx0ZXh0IHk9IjQzIiBmaWxsPSIjOGI5NDllIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNjAwIiBsZXR0ZXItc3BhY2luZz0iMSI+TU9ERUwgQ0FMTFM8L3RleHQ+CiAgICA8L2c+CgogICAgPGcgYXJpYS1oaWRkZW49InRydWUiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAgOCkiPgogICAgICA8cGF0aCBkPSJNNTAgMzg1IEMxNDQgMzk2IDIzMSAzNzQgMzE4IDM4MCBDNDI5IDM4OCA1MjIgMzU5IDYxNiAzNjcgQzcyMyAzNzYgODE0IDM0NSA5MDUgMzU0IEMxMDA4IDM2NCAxMDkwIDMzOSAxMTQ2IDMxMSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMmY4MTMyIiBzdHJva2Utd2lkdGg9IjciIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogICAgICA8cGF0aCBkPSJNMzE4IDM4MCBDMzA0IDM1NyAzMjEgMzIyIDMwOSAyNzIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIzODYzNiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICAgICAgPHBhdGggZD0iTTc1NiAzNjMgQzc0MyAzNDEgNzYwIDMwOCA3NTAgMjU2IiBmaWxsPSJub25lIiBzdHJva2U9IiMyMzg2MzYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CgogICAgICA8ZyBzdHJva2U9IiMzMDM2M2QiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj4KICAgICAgICA8cGF0aCBkPSJNMzA5IDI3NyBIMjg0Ii8+CiAgICAgICAgPHBhdGggZD0iTTMxMiAyOTQgSDMzNyIvPgogICAgICAgIDxwYXRoIGQ9Ik0zMDggMzExIEgyODMiLz4KICAgICAgICA8cGF0aCBkPSJNMzExIDMyOCBIMzM2Ii8+CiAgICAgICAgPHBhdGggZD0iTTMxMCAzNDUgSDI4NSIvPgogICAgICAgIDxwYXRoIGQ9Ik0zMTQgMzYyIEgzMzkiLz4KICAgICAgICA8cGF0aCBkPSJNMzE3IDM3NyBIMjkyIi8+CiAgICAgICAgPHBhdGggZD0iTTc1MCAyNjEgSDcyNSIvPgogICAgICAgIDxwYXRoIGQ9Ik03NTMgMjc4IEg3NzgiLz4KICAgICAgICA8cGF0aCBkPSJNNzQ5IDI5NSBINzI0Ii8+CiAgICAgICAgPHBhdGggZD0iTTc1MiAzMTIgSDc3NyIvPgogICAgICAgIDxwYXRoIGQ9Ik03NTIgMzI5IEg3MjciLz4KICAgICAgICA8cGF0aCBkPSJNNzU1IDM0NiBINzgwIi8+CiAgICAgICAgPHBhdGggZD0iTTc1NiAzNTkgSDczMSIvPgogICAgICA8L2c+CgogICAgICA8Zz4KICAgICAgICA8dGl0bGU+MTIgRGVjIDIwMjYgwrcgMi44TSB0b3RhbCB0b2tlbnM8L3RpdGxlPgogICAgICAgIDxyZWN0IHg9IjI2NiIgeT0iMjY5IiB3aWR0aD0iMTgiIGhlaWdodD0iMTgiIHJ4PSI0IiBmaWxsPSIjMDA2ZDMyIi8+CiAgICAgIDwvZz4KICAgICAgPGc+CiAgICAgICAgPHRpdGxlPjEzIERlYyAyMDI2IMK3IDQuNzhNIHRvdGFsIHRva2VuczwvdGl0bGU+CiAgICAgICAgPHJlY3QgeD0iMzM3IiB5PSIyODYiIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgcng9IjQiIGZpbGw9IiMwMDZkMzIiLz4KICAgICAgPC9nPgogICAgICA8Zz4KICAgICAgICA8dGl0bGU+MTQgRGVjIDIwMjYgwrcgNC4yOE0gdG90YWwgdG9rZW5zPC90aXRsZT4KICAgICAgICA8cmVjdCB4PSIyNjUiIHk9IjMwMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNCIgZmlsbD0iIzAwNmQzMiIvPgogICAgICA8L2c+CiAgICAgIDxnPgogICAgICAgIDx0aXRsZT4xNSBEZWMgMjAyNiDCtyAxNC4xNk0gdG90YWwgdG9rZW5zPC90aXRsZT4KICAgICAgICA8cmVjdCB4PSIzMzYiIHk9IjMyMCIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNCIgZmlsbD0iIzI2YTY0MSIvPgogICAgICA8L2c+CiAgICAgIDxnPgogICAgICAgIDx0aXRsZT4xNiBEZWMgMjAyNiDCtyA1MC42OU0gdG90YWwgdG9rZW5zPC90aXRsZT4KICAgICAgICA8cmVjdCB4PSIyNjciIHk9IjMzNyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNCIgZmlsbD0iIzM5ZDM1MyIvPgogICAgICA8L2c+CiAgICAgIDxnPgogICAgICAgIDx0aXRsZT4xNyBEZWMgMjAyNiDCtyAxMi42N00gdG90YWwgdG9rZW5zPC90aXRsZT4KICAgICAgICA8cmVjdCB4PSIzMzkiIHk9IjM1NCIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNCIgZmlsbD0iIzI2YTY0MSIvPgogICAgICA8L2c+CiAgICAgIDxnPgogICAgICAgIDx0aXRsZT4xOCBEZWMgMjAyNiDCtyAyMDYuMUsgdG90YWwgdG9rZW5zPC90aXRsZT4KICAgICAgICA8cmVjdCB4PSIyNzQiIHk9IjM2OSIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNCIgZmlsbD0iIzBlNDQyOSIvPgogICAgICA8L2c+CiAgICAgIDxnPgogICAgICAgIDx0aXRsZT4xOSBEZWMgMjAyNiDCtyAzLjQyTSB0b3RhbCB0b2tlbnM8L3RpdGxlPgogICAgICAgIDxyZWN0IHg9IjcwNyIgeT0iMjUzIiB3aWR0aD0iMTgiIGhlaWdodD0iMTgiIHJ4PSI0IiBmaWxsPSIjMDA2ZDMyIi8+CiAgICAgIDwvZz4KICAgICAgPGc+CiAgICAgICAgPHRpdGxlPjIwIERlYyAyMDI2IMK3IDUuNTNNIHRvdGFsIHRva2VuczwvdGl0bGU+CiAgICAgICAgPHJlY3QgeD0iNzc4IiB5PSIyNzAiIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgcng9IjQiIGZpbGw9IiMyNmE2NDEiLz4KICAgICAgPC9nPgogICAgICA8Zz4KICAgICAgICA8dGl0bGU+MjEgRGVjIDIwMjYgwrcgNTIuMDFNIHRvdGFsIHRva2VuczwvdGl0bGU+CiAgICAgICAgPHJlY3QgeD0iNzA2IiB5PSIyODciIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgcng9IjQiIGZpbGw9IiMzOWQzNTMiLz4KICAgICAgPC9nPgogICAgICA8Zz4KICAgICAgICA8dGl0bGU+MjIgRGVjIDIwMjYgwrcgNDE3LjhLIHRvdGFsIHRva2VuczwvdGl0bGU+CiAgICAgICAgPHJlY3QgeD0iNzc3IiB5PSIzMDQiIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgcng9IjQiIGZpbGw9IiMwZTQ0MjkiLz4KICAgICAgPC9nPgogICAgICA8Zz4KICAgICAgICA8dGl0bGU+MjMgRGVjIDIwMjYgwrcgODguMjhNIHRvdGFsIHRva2VuczwvdGl0bGU+CiAgICAgICAgPHJlY3QgeD0iNzA5IiB5PSIzMjEiIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgcng9IjQiIGZpbGw9IiMzOWQzNTMiLz4KICAgICAgPC9nPgogICAgICA8Zz4KICAgICAgICA8dGl0bGU+MjQgRGVjIDIwMjYgwrcgMTE0Ljg3TSB0b3RhbCB0b2tlbnM8L3RpdGxlPgogICAgICAgIDxyZWN0IHg9Ijc4MCIgeT0iMzM4IiB3aWR0aD0iMTgiIGhlaWdodD0iMTgiIHJ4PSI0IiBmaWxsPSIjMzlkMzUzIi8+CiAgICAgIDwvZz4KICAgICAgPGc+CiAgICAgICAgPHRpdGxlPjI1IERlYyAyMDI2IMK3IDU5NS4xSyB0b3RhbCB0b2tlbnM8L3RpdGxlPgogICAgICAgIDxyZWN0IHg9IjcxMyIgeT0iMzUxIiB3aWR0aD0iMTgiIGhlaWdodD0iMTgiIHJ4PSI0IiBmaWxsPSIjMDA2ZDMyIi8+CiAgICAgIDwvZz4KCiAgICAgIDxjaXJjbGUgY3g9IjExNDYiIGN5PSIzMTEiIHI9IjEyIiBmaWxsPSIjMzlkMzUzIiBvcGFjaXR5PSIwLjA4IiBmaWx0ZXI9InVybCgjbGl2ZS1zdGF0dXMtZ2xvdykiLz4KICAgICAgPGNpcmNsZSBjeD0iMTE0NiIgY3k9IjMxMSIgcj0iOSIgZmlsbD0iIzBkMTExNyIgc3Ryb2tlPSIjMzlkMzUzIiBzdHJva2Utd2lkdGg9IjMiLz4KICAgICAgPGNpcmNsZSBjeD0iMTE0NiIgY3k9IjMxMSIgcj0iMyIgZmlsbD0iIzM5ZDM1MyIgZmlsdGVyPSJ1cmwoI2xpdmUtc3RhdHVzLWdsb3cpIi8+CiAgICA8L2c+CgogICAgPHRleHQgeD0iMzE4IiB5PSI0MjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM4Yjk0OWUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI2MDAiIGxldHRlci1zcGFjaW5nPSIwLjgiPldFRUsgMSDCtyAxMiBERUMgVE8gMTggREVDPC90ZXh0PgogICAgPHRleHQgeD0iNzU2IiB5PSI0MDkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM4Yjk0OWUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI2MDAiIGxldHRlci1zcGFjaW5nPSIwLjgiPldFRUsgMiDCtyAxOSBERUMgVE8gMjUgREVDPC90ZXh0PgoKICAgIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDg5NCA0MTEpIj4KICAgICAgPHRleHQgeD0iMCIgeT0iMTQiIGZpbGw9IiM4Yjk0OWUiIGZvbnQtc2l6ZT0iMTIiPkxFU1M8L3RleHQ+CiAgICAgIDxyZWN0IHg9IjQzIiB5PSIxIiB3aWR0aD0iMTQiIGhlaWdodD0iMTQiIHJ4PSIzIiBmaWxsPSIjMTYxYjIyIiBzdHJva2U9IiMzMDM2M2QiLz4KICAgICAgPHJlY3QgeD0iNjQiIHk9IjEiIHdpZHRoPSIxNCIgaGVpZ2h0PSIxNCIgcng9IjMiIGZpbGw9IiMwZTQ0MjkiLz4KICAgICAgPHJlY3QgeD0iODUiIHk9IjEiIHdpZHRoPSIxNCIgaGVpZ2h0PSIxNCIgcng9IjMiIGZpbGw9IiMwMDZkMzIiLz4KICAgICAgPHJlY3QgeD0iMTA2IiB5PSIxIiB3aWR0aD0iMTQiIGhlaWdodD0iMTQiIHJ4PSIzIiBmaWxsPSIjMjZhNjQxIi8+CiAgICAgIDxyZWN0IHg9IjEyNyIgeT0iMSIgd2lkdGg9IjE0IiBoZWlnaHQ9IjE0IiByeD0iMyIgZmlsbD0iIzM5ZDM1MyIvPgogICAgICA8dGV4dCB4PSIxNDkiIHk9IjE0IiBmaWxsPSIjOGI5NDllIiBmb250LXNpemU9IjEyIj5NT1JFPC90ZXh0PgogICAgPC9nPgoKICAgIDx0ZXh0IHg9IjUyIiB5PSI0NTQiIGZpbGw9IiM2NTZkNzYiIGZvbnQtc2l6ZT0iMTIiPkFnZ3JlZ2F0ZSB1c2FnZSBhY3Jvc3MgYWxsIENvZGV4IHdvcmtzcGFjZXMgwrcgYWN0aXZpdHkgY2VsbHMgc2hvdyByZWxhdGl2ZSBkYWlseSBjb21wdXRlPC90ZXh0PgogIDwvZz4KPC9zdmc+Cg==
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="476" viewBox="0 0 1200 476" role="img" aria-labelledby="title desc">
+  <title id="title">Rahul's Codex engineering activity over the rolling last two weeks</title>
+  <desc id="desc">Rolling 14-day Codex activity across all workspaces from 13 Dec to 26 Dec 2026: 353.61M total tokens, 96.8 percent input reuse, 11.2M fresh input tokens, 770K output tokens, 103 sessions, 2,994 model calls, and 14 active days. The current partial day is included. This graphic refreshes automatically every 12 hours; last sync 26 Dec 2026 02:23 IST.</desc>
+
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.25" fill="#30363d" opacity="0.46"/>
+    </pattern>
+    <filter id="live-status-glow" x="-180%" y="-180%" width="460%" height="460%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="4.5" result="blur"/>
+      <feFlood flood-color="#39d353" flood-opacity="0.9" result="glow-color"/>
+      <feComposite in="glow-color" in2="blur" operator="in" result="colored-glow"/>
+      <feMerge>
+        <feMergeNode in="colored-glow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="474" rx="24" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <rect x="2" y="2" width="1196" height="472" rx="23" fill="url(#grid)" opacity="0.42"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', 'Roboto Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-variant-numeric="tabular-nums">
+    <text x="52" y="50" fill="#8b949e" font-size="15" font-weight="600" letter-spacing="1.7">CODEX / ENGINEERING ACTIVITY</text>
+
+    <g transform="translate(908 27)">
+      <rect width="240" height="38" rx="19" fill="#161b22" stroke="#30363d"/>
+      <circle cx="23" cy="19" r="15" fill="#39d353" opacity="0.07"/>
+      <circle cx="23" cy="19" r="9" fill="#39d353" opacity="0.16" filter="url(#live-status-glow)"/>
+      <circle cx="23" cy="19" r="4.5" fill="#39d353" filter="url(#live-status-glow)"/>
+      <text x="43" y="24" fill="#c9d1d9" font-size="13" font-weight="600" letter-spacing="0.85">AUTO-REFRESH · 12H</text>
+    </g>
+
+    <text x="52" y="112" fill="#f0f6fc" font-size="50" font-weight="700" letter-spacing="-1.6">353.61M</text>
+    <text x="248" y="104" fill="#8b949e" font-size="16" font-weight="600" letter-spacing="1.35">TOTAL TOKENS</text>
+    <text x="52" y="140" fill="#c9d1d9" font-size="14" font-weight="600" letter-spacing="0.7">ROLLING 14 DAYS · 13 DEC TO 26 DEC 2026 · ASIA/KOLKATA</text>
+    <text x="1148" y="100" text-anchor="end" fill="#8b949e" font-size="13">Rolling 14-day window</text>
+    <text x="1148" y="124" text-anchor="end" fill="#8b949e" font-size="13">Current partial day included</text>
+    <text x="1148" y="148" text-anchor="end" fill="#c9d1d9" font-size="13" font-weight="600">LAST SYNC · 26 DEC 2026 · 02:23 IST</text>
+
+    <path d="M52 168 H1148" stroke="#21262d"/>
+
+    <g transform="translate(52 187)">
+      <text y="20" fill="#f0f6fc" font-size="21" font-weight="700">96.8%</text>
+      <text y="43" fill="#8b949e" font-size="13" font-weight="600" letter-spacing="1">INPUT REUSE</text>
+    </g>
+    <path d="M244 184 V232" stroke="#30363d"/>
+    <g transform="translate(278 187)">
+      <text y="20" fill="#f0f6fc" font-size="21" font-weight="700">11.2M</text>
+      <text y="43" fill="#8b949e" font-size="13" font-weight="600" letter-spacing="1">FRESH INPUT</text>
+    </g>
+    <path d="M470 184 V232" stroke="#30363d"/>
+    <g transform="translate(504 187)">
+      <text y="20" fill="#f0f6fc" font-size="21" font-weight="700">770K</text>
+      <text y="43" fill="#8b949e" font-size="13" font-weight="600" letter-spacing="1">OUTPUT</text>
+    </g>
+    <path d="M686 184 V232" stroke="#30363d"/>
+    <g transform="translate(720 187)">
+      <text y="20" fill="#f0f6fc" font-size="21" font-weight="700">103</text>
+      <text y="43" fill="#8b949e" font-size="13" font-weight="600" letter-spacing="1">SESSIONS</text>
+    </g>
+    <path d="M866 184 V232" stroke="#30363d"/>
+    <g transform="translate(900 187)">
+      <text y="20" fill="#f0f6fc" font-size="21" font-weight="700">2,994</text>
+      <text y="43" fill="#8b949e" font-size="13" font-weight="600" letter-spacing="1">MODEL CALLS</text>
+    </g>
+
+    <g aria-hidden="true" transform="translate(0 8)">
+      <path d="M50 385 C144 396 231 374 318 380 C429 388 522 359 616 367 C723 376 814 345 905 354 C1008 364 1090 339 1146 311" fill="none" stroke="#2f8132" stroke-width="7" stroke-linecap="round"/>
+      <path d="M318 380 C304 357 321 322 309 272" fill="none" stroke="#238636" stroke-width="4" stroke-linecap="round"/>
+      <path d="M756 363 C743 341 760 308 750 256" fill="none" stroke="#238636" stroke-width="4" stroke-linecap="round"/>
+
+      <g stroke="#30363d" stroke-width="2" stroke-linecap="round">
+        <path d="M309 277 H284"/>
+        <path d="M312 294 H337"/>
+        <path d="M308 311 H283"/>
+        <path d="M311 328 H336"/>
+        <path d="M310 345 H285"/>
+        <path d="M314 362 H339"/>
+        <path d="M317 377 H292"/>
+        <path d="M750 261 H725"/>
+        <path d="M753 278 H778"/>
+        <path d="M749 295 H724"/>
+        <path d="M752 312 H777"/>
+        <path d="M752 329 H727"/>
+        <path d="M755 346 H780"/>
+        <path d="M756 359 H731"/>
+      </g>
+
+      <g>
+        <title>13 Dec 2026 · 4.78M total tokens</title>
+        <rect x="266" y="269" width="18" height="18" rx="4" fill="#006d32"/>
+      </g>
+      <g>
+        <title>14 Dec 2026 · 4.28M total tokens</title>
+        <rect x="337" y="286" width="18" height="18" rx="4" fill="#006d32"/>
+      </g>
+      <g>
+        <title>15 Dec 2026 · 14.16M total tokens</title>
+        <rect x="265" y="303" width="18" height="18" rx="4" fill="#26a641"/>
+      </g>
+      <g>
+        <title>16 Dec 2026 · 50.69M total tokens</title>
+        <rect x="336" y="320" width="18" height="18" rx="4" fill="#39d353"/>
+      </g>
+      <g>
+        <title>17 Dec 2026 · 12.67M total tokens</title>
+        <rect x="267" y="337" width="18" height="18" rx="4" fill="#26a641"/>
+      </g>
+      <g>
+        <title>18 Dec 2026 · 206.1K total tokens</title>
+        <rect x="339" y="354" width="18" height="18" rx="4" fill="#0e4429"/>
+      </g>
+      <g>
+        <title>19 Dec 2026 · 3.42M total tokens</title>
+        <rect x="274" y="369" width="18" height="18" rx="4" fill="#006d32"/>
+      </g>
+      <g>
+        <title>20 Dec 2026 · 5.53M total tokens</title>
+        <rect x="707" y="253" width="18" height="18" rx="4" fill="#26a641"/>
+      </g>
+      <g>
+        <title>21 Dec 2026 · 52.01M total tokens</title>
+        <rect x="778" y="270" width="18" height="18" rx="4" fill="#39d353"/>
+      </g>
+      <g>
+        <title>22 Dec 2026 · 417.8K total tokens</title>
+        <rect x="706" y="287" width="18" height="18" rx="4" fill="#0e4429"/>
+      </g>
+      <g>
+        <title>23 Dec 2026 · 88.28M total tokens</title>
+        <rect x="777" y="304" width="18" height="18" rx="4" fill="#39d353"/>
+      </g>
+      <g>
+        <title>24 Dec 2026 · 114.87M total tokens</title>
+        <rect x="709" y="321" width="18" height="18" rx="4" fill="#39d353"/>
+      </g>
+      <g>
+        <title>25 Dec 2026 · 885.5K total tokens</title>
+        <rect x="780" y="338" width="18" height="18" rx="4" fill="#006d32"/>
+      </g>
+      <g>
+        <title>26 Dec 2026 · 1.42M total tokens</title>
+        <rect x="713" y="351" width="18" height="18" rx="4" fill="#006d32"/>
+      </g>
+
+      <circle cx="1146" cy="311" r="12" fill="#39d353" opacity="0.08" filter="url(#live-status-glow)"/>
+      <circle cx="1146" cy="311" r="9" fill="#0d1117" stroke="#39d353" stroke-width="3"/>
+      <circle cx="1146" cy="311" r="3" fill="#39d353" filter="url(#live-status-glow)"/>
+    </g>
+
+    <text x="318" y="424" text-anchor="middle" fill="#8b949e" font-size="13" font-weight="600" letter-spacing="0.8">WEEK 1 · 13 DEC TO 19 DEC</text>
+    <text x="756" y="409" text-anchor="middle" fill="#8b949e" font-size="13" font-weight="600" letter-spacing="0.8">WEEK 2 · 20 DEC TO 26 DEC</text>
+
+    <g transform="translate(894 411)">
+      <text x="0" y="14" fill="#8b949e" font-size="12">LESS</text>
+      <rect x="43" y="1" width="14" height="14" rx="3" fill="#161b22" stroke="#30363d"/>
+      <rect x="64" y="1" width="14" height="14" rx="3" fill="#0e4429"/>
+      <rect x="85" y="1" width="14" height="14" rx="3" fill="#006d32"/>
+      <rect x="106" y="1" width="14" height="14" rx="3" fill="#26a641"/>
+      <rect x="127" y="1" width="14" height="14" rx="3" fill="#39d353"/>
+      <text x="149" y="14" fill="#8b949e" font-size="12">MORE</text>
+    </g>
+
+    <text x="52" y="454" fill="#656d76" font-size="12">Aggregate usage across all Codex workspaces · activity cells show relative daily compute</text>
+  </g>
+</svg>
